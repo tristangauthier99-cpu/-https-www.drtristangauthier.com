@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr Tristan Gauthier, chiropraticien à Chicoutimi. Urgences acceptées. Douleurs lombaires, cervicales, tendinites, hernies discales, commotions cérébrales.">
+    <title>Dr Tristan Gauthier | Chiropraticien Chicoutimi</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; }
+        header, footer { background:#1a2a36; color:white; text-align:center; padding:20px 10px; }
+        nav { background:#2d3e50; color:white; text-align:center; padding:10px; }
+        nav a { color:white; margin:0 15px; text-decoration:none; }
+        section { padding:20px; max-width:900px; margin:auto; }
+        img { max-width:100%; height:auto; margin:20px 0; border-radius:6px; }
+        .cta-button { display:inline-block; background:#0074cc; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; margin:10px 0; }
+        .fixed-button { position:fixed; bottom:20px; right:20px; background:#28a745; color:white; padding:12px 18px; border-radius:50px; text-decoration:none; font-weight:bold; box-shadow:0 2px 6px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dr Tristan Gauthier</h1>
+    <p>Chiropraticien à Chicoutimi - Urgences acceptées</p>
+    <img src="https://images.unsplash.com/photo-1588776814546-4c03f3ad0c17" alt="Clinique chiropratique moderne">
+</header>
+
+<nav>
+    <a href="#a-propos">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#urgences">Urgences</a>
+    <a href="#rendezvous">Rendez-vous</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="a-propos">
+    <h2>À propos</h2>
+    <p>Originaire de la Montérégie, Dr Tristan Gauthier a obtenu son Doctorat en Chiropratique de l’UQTR en 2024. Passionné de sports, il s’est impliqué dans plusieurs équipes professionnelles, collégiales et universitaires.</p>
+    <p>Il est spécialisé dans la prise en charge des blessures neuro-musculo-squelettiques, des commotions cérébrales et des pathologies mécaniques. Il suit actuellement une formation de 2e cycle en chiropratique sportive.</p>
+    <img src="https://images.unsplash.com/photo-1629904853893-c2c8981a89d2" alt="Consultation chiropratique">
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+    <ul>
+        <li>Traitement des douleurs lombaires, cervicales, costales et articulaires</li>
+        <li>Prise en charge des tendinites et hernies discales</li>
+        <li>Gestion des commotions cérébrales</li>
+        <li>Consultations d’urgence</li>
+        <li>Prescriptions de radiographies au besoin</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1" alt="Soins pour sportifs">
+</section>
+
+<section id="urgences">
+    <h2>Urgences chiropratiques</h2>
+    <p>Douleur aiguë ou problème soudain ? Dr Tristan Gauthier accepte les urgences pour les douleurs cervicales, lombaires, costales ou toute articulation. Radiographie prescrite si nécessaire pour une prise en charge complète et rapide.</p>
+</section>
+
+<section>
+    <h2>Prévention des douleurs lombaires</h2>
+    <img src="https://i.ibb.co/6P6Dn1c/infographie-lombalgie.png" alt="Infographie prévention lombalgie">
+</section>
+
+<section id="rendezvous">
+    <h2>Prendre rendez-vous</h2>
+    <p>Réservez votre consultation avec Dr Tristan Gauthier :</p>
+    <a class="cta-button" href="https://cliniqueremixsante.janeapp.com/#/staff_member/77" target="_blank">Réserver sur JaneApp</a>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📞 <a href="tel:4184377777">(418) 437-7777</a><br>
+    📍 Clinique Remix Santé, Chicoutimi<br>
+    📧 info@remixsante.com</p>
+</section>
+
+<a class="fixed-button" href="https://cliniqueremixsante.janeapp.com/#/staff_member/77" target="_blank">Prendre RDV</a>
+
+<footer>
+    <p>&copy; 2025 Dr Tristan Gauthier, Chiropraticien</p>
+</footer>
+
+</body>
+</html>
